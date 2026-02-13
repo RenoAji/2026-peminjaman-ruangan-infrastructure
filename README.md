@@ -7,6 +7,28 @@
 
 Verifikasi: `docker --version && docker-compose --version`
 
+## Menempatkan Repository
+
+`docker-compose.yml` memakai path relatif `../backend` dan `../frontend`, jadi struktur folder harus seperti ini:
+
+```
+peminjaman-ruangan/
+├── infrastructure/
+│   └── docker-compose.yml
+├── backend/
+└── frontend/
+```
+
+Contoh setup:
+
+```bash
+mkdir peminjaman-ruangan
+cd peminjaman-ruangan
+git clone https://github.com/RenoAji/2026-peminjaman-ruangan-infrastructure.git infrastructure
+git clone https://github.com/RenoAji/2026-peminjaman-ruangan-backend.git backend
+git clone https://github.com/RenoAji/2026-peminjaman-ruangan-frontend.git frontend
+```
+
 ## Quick Start
 
 ```bash
